@@ -102,14 +102,7 @@ function initContactForm() {
       return;
     }
 
-    const endpoint = (form.getAttribute("action") || "").trim();
-    if (!endpoint) {
-      setFeedback(
-        "Formulário validado! Configure o endpoint do Formspree no atributo action do <form> para ativar o envio.",
-        "is-error"
-      );
-      return;
-    }
+    const endpoint = (form.getAttribute("action") || form.action).trim();
 
     const originalText = submitBtn.textContent;
     submitBtn.disabled = true;
