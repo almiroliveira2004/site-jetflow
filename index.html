@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="JetFlow System — Software completo para gestão de Lava-Rápido e Estética Automotiva. Check-in expresso, gestão de pátio, frente de caixa, agenda inteligente e relatórios." />
+  <title>JetFlow System — Gestão Inteligente para seu Lava-Rápido</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Barra de Navegação -->
+  <header class="navbar" id="topo">
+    <div class="container navbar-inner">
+      <a href="#topo" class="brand" aria-label="JetFlow System - Início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="28" height="28" rx="6" fill="#D32F2F" />
+            <path d="M7 15.5L13 8.5H17.5L13.8 13.5H20.5L14 20.5H9.8L13.2 15.5H7Z" fill="#FFFFFF" />
+          </svg>
+        </span>
+        <span class="brand-text">JetFlow <strong>System</strong></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="#modulos" class="nav-link">Módulos</a></li>
+          <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+        <a href="#contato" class="btn btn-primary nav-cta">Solicitar Demonstração</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="hero-badge">Carbon Red Edition • Gestão Automotiva</span>
+          <h1 class="hero-title">Transforme a gestão do seu Lava-Rápido</h1>
+          <p class="hero-subtitle">
+            Controle o pátio em tempo real, agilize o atendimento com check-in expresso e tenha visão total do seu caixa, agenda e produtividade em um só sistema.
+          </p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary btn-lg">Solicitar Demonstração</a>
+            <a href="#modulos" class="btn btn-outline btn-lg">Conhecer Módulos</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>100%</strong>
+              <span>Foco em operação de pátio</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>Multi-Empresa</strong>
+              <span>Isolamento seguro de dados</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>Desktop + Nuvem</strong>
+              <span>Rápido e sempre atualizado</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-preview reveal" aria-label="Prévia dos módulos do sistema">
+          <div class="preview-window">
+            <div class="preview-topbar">
+              <div class="preview-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-muted"></span>
+                <span class="dot dot-muted"></span>
+              </div>
+              <span class="preview-title">JetFlow System — Painel Operacional</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-stat-row">
+                <div class="preview-stat">
+                  <span class="stat-label">No Pátio</span>
+                  <strong class="stat-value">14 veículos</strong>
+                </div>
+                <div class="preview-stat accent-border">
+                  <span class="stat-label">Check-ins Hoje</span>
+                  <strong class="stat-value">38 ordens</strong>
+                </div>
+              </div>
+              <div class="preview-list">
+                <div class="preview-row">
+                  <div>
+                    <strong>ABC-1D23 • Civic Touring</strong>
+                    <span>Lavagem Técnica + Cera</span>
+                  </div>
+                  <span class="status-tag status-active">Em Box 02</span>
+                </div>
+                <div class="preview-row">
+                  <div>
+                    <strong>FGH-9J10 • Compass Limited</strong>
+                    <span>Higienização Interna</span>
+                  </div>
+                  <span class="status-tag status-ready">Pronto</span>
+                </div>
+                <div class="preview-row">
+                  <div>
+                    <strong>KLM-4N56 • Hilux SRX</strong>
+                    <span>Lavagem Completa</span>
+                  </div>
+                  <span class="status-tag status-wait">Aguardando</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Recursos (Módulos) -->
+    <section class="section section-surface" id="modulos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Módulos do Sistema</span>
+          <h2 class="section-title">Tudo o que sua operação precisa em um só lugar</h2>
+          <p class="section-subtitle">
+            Ferramentas desenhadas para eliminar filas, evitar erros de caixa e dar previsibilidade ao seu negócio.
+          </p>
+        </div>
+
+        <div class="modules-grid">
+          <!-- Check-in Expresso -->
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>Check-in Expresso</h3>
+            <p>
+              Abra ordens de serviço em segundos pela placa do veículo, selecione serviços adicionais e registre avarias na entrada sem burocracia.
+            </p>
+          </article>
+
+          <!-- Gestão de Pátio -->
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
+                <circle cx="7" cy="17" r="2" />
+                <circle cx="17" cy="17" r="2" />
+              </svg>
+            </div>
+            <h3>Gestão de Pátio</h3>
+            <p>
+              Acompanhe em tempo real cada veículo na fila, em lavagem ou finalizado, com controle de box e responsável por etapa.
+            </p>
+          </article>
+
+          <!-- Frente de Caixa -->
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2" />
+                <line x1="2" y1="10" x2="22" y2="10" />
+              </svg>
+            </div>
+            <h3>Frente de Caixa</h3>
+            <p>
+              Recebimento ágil com múltiplas formas de pagamento, abertura e fechamento de turno, sangrias, reforços e emissão de comprovante.
+            </p>
+          </article>
+
+          <!-- Agenda Inteligente -->
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </div>
+            <h3>Agenda Inteligente</h3>
+            <p>
+              Organize horários de serviços detalhados como polimento e higienização, evitando conflitos de capacidade e atrasos na entrega.
+            </p>
+          </article>
+
+          <!-- Relatórios -->
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10" />
+                <line x1="12" y1="20" x2="12" y2="4" />
+                <line x1="6" y1="20" x2="6" y2="14" />
+              </svg>
+            </div>
+            <h3>Relatórios</h3>
+            <p>
+              Indicadores claros de faturamento, ticket médio, inadimplência e produtividade por colaborador para decisões baseadas em dados.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Diferenciais -->
+    <section class="section" id="diferenciais">
+      <div class="container differentials-grid">
+        <div class="differentials-intro reveal">
+          <span class="section-eyebrow">Por que escolher o JetFlow</span>
+          <h2 class="section-title">Estrutura profissional para crescer com segurança</h2>
+          <p class="section-subtitle">
+            Desenvolvido com foco em estabilidade, proteção dos dados da sua empresa e suporte próximo para você não parar na hora do pico.
+          </p>
+          <a href="#contato" class="btn btn-primary">Falar com um Consultor</a>
+        </div>
+
+        <ul class="differentials-list">
+          <li class="differential-item reveal">
+            <span class="check-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </span>
+            <div>
+              <h3>Segurança Multi-Empresa</h3>
+              <p>
+                Arquitetura preparada para múltiplas unidades ou empresas com isolamento rigoroso de dados, permissões por usuário e rastreabilidade.
+              </p>
+            </div>
+          </li>
+
+          <li class="differential-item reveal">
+            <span class="check-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </span>
+            <div>
+              <h3>Atualizações Automáticas</h3>
+              <p>
+                Novas melhorias, ajustes fiscais e recursos de performance chegam automaticamente ao seu sistema sem processos manuais complexos.
+              </p>
+            </div>
+          </li>
+
+          <li class="differential-item reveal">
+            <span class="check-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </span>
+            <div>
+              <h3>Help Desk Integrado</h3>
+              <p>
+                Precisou de ajuda? Acesse a central de atendimento e suporte técnico diretamente pelo sistema para resolver dúvidas com agilidade.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section class="section section-surface" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-eyebrow">Solicite uma Demonstração</span>
+          <h2 class="section-title">Leve o JetFlow System para o seu Lava-Rápido</h2>
+          <p class="section-subtitle">
+            Preencha o formulário ao lado e nossa equipe entrará em contato pelo WhatsApp ou e-mail para apresentar o sistema na prática.
+          </p>
+
+          <div class="contact-highlights">
+            <div class="highlight-box">
+              <strong>Implantação assistida</strong>
+              <span>Ajudamos você a cadastrar serviços, preços e equipe.</span>
+            </div>
+            <div class="highlight-box">
+              <strong>Sem compromisso</strong>
+              <span>Demonstração personalizada para o porte do seu pátio.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card reveal">
+          <!-- Configure o atributo action abaixo com o endpoint do Formspree (ex: https://formspree.io/f/seu_id) -->
+          <form id="contactForm" class="contact-form" action="" method="POST" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome *</label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  placeholder="Seu nome completo"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="estabelecimento">Nome do Estabelecimento (Lava-Rápido) *</label>
+                <input
+                  type="text"
+                  id="estabelecimento"
+                  name="estabelecimento"
+                  placeholder="Ex: Auto Spa Prime"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="whatsapp">WhatsApp *</label>
+                <input
+                  type="tel"
+                  id="whatsapp"
+                  name="whatsapp"
+                  placeholder="(11) 99999-9999"
+                  required
+                  autocomplete="tel"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">E-mail *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="voce@sualavagem.com.br"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="4"
+                placeholder="Conte um pouco sobre sua operação, quantidade de boxes ou dúvidas..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+              Solicitar Demonstração
+            </button>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#topo" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="28" height="28" rx="6" fill="#D32F2F" />
+              <path d="M7 15.5L13 8.5H17.5L13.8 13.5H20.5L14 20.5H9.8L13.2 15.5H7Z" fill="#FFFFFF" />
+            </svg>
+          </span>
+          <span class="brand-text">JetFlow <strong>System</strong></span>
+        </a>
+        <p class="footer-copy">© <span id="currentYear">2026</span> JetFlow System. Todos os direitos reservados.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#modulos">Módulos</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato">Contato</a>
+        <a href="mailto:suporte@jetflowsystem.com.br" class="footer-support">suporte@jetflowsystem.com.br</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
